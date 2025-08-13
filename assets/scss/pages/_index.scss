@@ -1,0 +1,13 @@
+body{
+    background: lightgray;
+}
+
+.boxes{
+    display: flex;
+    & > * {
+        width: 100px;
+        height: 100px;
+        border-radius: var(--bs-border-radius-pill);
+        background: $n300;
+    }
+}
